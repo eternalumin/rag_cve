@@ -1,0 +1,49 @@
+# Data files (downloaded, not committed)
+data/raw/
+data/cves/
+data/cisa/
+data/mitre/
+*.json
+*.csv
+*.parquet
+
+# Knowledge graphs
+*.gpickle
+*.graphml
+
+# Embeddings and vector stores
+embeddings/
+vectorstore/
+chroma_db/
+
+# Models
+models/
+
+# Secrets
+.env
+.env.*
+*.env
+api_key*
+SECRET*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
